@@ -1,0 +1,30 @@
+# Xcode build artifacts
+Builds/MacOSX/build/
+Builds/MacOSX/*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+
+# Claude local settings
+.claude/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# JUCE Projucer
+*.jucer.bak
+
+# Object files and compiled output
+*.o
+*.a
+*.d
+*.dia
+
+# IDE
+.vscode/
+.idea/
+
+# Plugin binaries (distributed separately)
+*.vst3
+*.component
+*.app
